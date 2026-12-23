@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73914"}
+
 # Retail Business Intelligence Analysis
 
 ## Project Overview
