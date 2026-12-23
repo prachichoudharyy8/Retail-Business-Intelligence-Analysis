@@ -44,6 +44,14 @@ The business generated approximately 2.33 million in sales and 292.3K in profit,
 - Tables are the largest loss-making sub-category.
 - Bookcases and Supplies also contribute to losses.
 
+## Business Recommendations
+
+- **Improve Furniture Profitability:** Review pricing and operational costs for loss-making products, particularly Tables and Bookcases.
+- **Optimize Discount Strategies:** Avoid excessive discounts that negatively impact profit margins.
+- **Focus on High-Performing Categories:** Increase investment in profitable categories such as Technology.
+- **Strengthen Customer Targeting:** Develop targeted marketing campaigns for the Consumer segment, which generates the highest sales.
+- **Improve Product Performance:** Identify underperforming products and revise their pricing or promotional strategies.
+- **Monitor Regional Performance:** Use regional sales and profit trends to improve resource allocation and business decisions.
 ### 5. Discount Impact Analysis
 Higher discounts are associated with lower profitability in several orders. Excessive discounting may negatively affect business margins.
 
