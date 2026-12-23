@@ -24,3 +24,28 @@ This project analyses retail sales and profitability using Tableau. It focuses o
 - Total Customers: 804
 - Profit Margin: 12.56%
 :::
+## Key Business Insights
+
+### 1. Overall Business Performance
+The business generated approximately 2.33 million in sales and 292.3K in profit, achieving a profit margin of 12.56%.
+
+### 2. Category Performance
+- Technology is the highest revenue-generating category.
+- Furniture generates substantial sales but comparatively lower profitability.
+- Office Supplies contributes consistently to overall revenue.
+
+### 3. Customer Segment Analysis
+- Consumer is the largest customer segment, contributing approximately 50% of total sales.
+- Corporate is the second-largest segment.
+- Home Office contributes the least to total sales.
+
+### 4. Sub-Category Profitability
+- Copiers generate the highest profit.
+- Tables are the largest loss-making sub-category.
+- Bookcases and Supplies also contribute to losses.
+
+### 5. Discount Impact Analysis
+Higher discounts are associated with lower profitability in several orders. Excessive discounting may negatively affect business margins.
+
+### 6. Product Performance
+The Top 10 Products analysis identifies high-revenue products that can be prioritised for inventory planning and promotional strategies.
