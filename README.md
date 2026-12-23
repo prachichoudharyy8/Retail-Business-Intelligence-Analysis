@@ -43,6 +43,12 @@ The business generated approximately 2.33 million in sales and 292.3K in profit,
 - Copiers generate the highest profit.
 - Tables are the largest loss-making sub-category.
 - Bookcases and Supplies also contribute to losses.
+- 
+### 5. Discount Impact Analysis
+Higher discounts are associated with lower profitability in several orders. Excessive discounting may negatively affect business margins.
+
+### 6. Product Performance
+The Top 10 Products analysis identifies high-revenue products that can be prioritised for inventory planning and promotional strategies.
 
 ## Business Recommendations
 
@@ -52,8 +58,15 @@ The business generated approximately 2.33 million in sales and 292.3K in profit,
 - **Strengthen Customer Targeting:** Develop targeted marketing campaigns for the Consumer segment, which generates the highest sales.
 - **Improve Product Performance:** Identify underperforming products and revise their pricing or promotional strategies.
 - **Monitor Regional Performance:** Use regional sales and profit trends to improve resource allocation and business decisions.
-### 5. Discount Impact Analysis
-Higher discounts are associated with lower profitability in several orders. Excessive discounting may negatively affect business margins.
 
-### 6. Product Performance
-The Top 10 Products analysis identifies high-revenue products that can be prioritised for inventory planning and promotional strategies.
+## Tableau Dashboards
+
+### 1. Retail Business Performance
+An overview of sales, profit, orders, customers, profit margins and regional performance.
+
+[View Dashboard](PASTE_DASHBOARD_LINK_HERE)
+
+### 2. Detailed Business Analysis
+A detailed analysis of product performance, customer segments, discount impact and profitability.
+
+[View Dashboard](PASTE_DASHBOARD_LINK_HERE)
