@@ -70,3 +70,13 @@ https://public.tableau.com/views/RetailBusinessIntelligenceDashboard_17980120580
 A detailed analysis of product performance, customer segments, discount impact and profitability.
 
 https://public.tableau.com/views/RetailBusinessIntelligenceDashboard_17980120580650/RetailBusinessPerformance?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+## Dashboard Previews
+
+### Retail Business Performance
+
+![Retail Business Performance](screenshots/Retail-Business-Performance.png)
+
+### Detailed Business Analysis
+
+![Detailed Business Analysis](screenshots/Detailed-Business-Analysis.png)
