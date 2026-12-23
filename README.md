@@ -64,9 +64,9 @@ The Top 10 Products analysis identifies high-revenue products that can be priori
 ### 1. Retail Business Performance
 An overview of sales, profit, orders, customers, profit margins and regional performance.
 
-[View Dashboard](PASTE_DASHBOARD_LINK_HERE)
+https://public.tableau.com/views/RetailBusinessIntelligenceDashboard_17980120580650/RetailBusinessPerformance?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ### 2. Detailed Business Analysis
 A detailed analysis of product performance, customer segments, discount impact and profitability.
 
-[View Dashboard](PASTE_DASHBOARD_LINK_HERE)
+https://public.tableau.com/views/RetailBusinessIntelligenceDashboard_17980120580650/RetailBusinessPerformance?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
